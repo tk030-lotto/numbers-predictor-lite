@@ -3,6 +3,15 @@
 const DEFAULT_NUMBERS_DATA = {
   "n3": [
     {
+      "round": 7143,
+      "date": "2026-12-24",
+      "numbers": [
+        0,
+        3,
+        9
+      ]
+    },
+    {
       "round": 7142,
       "date": "2026-12-23",
       "numbers": [
@@ -891,20 +900,21 @@ const DEFAULT_NUMBERS_DATA = {
         4,
         8,
         7
-      ]
-    },
-    {
-      "round": 7043,
-      "date": "2026-08-06",
-      "numbers": [
-        1,
-        6,
-        3
       ]
     }
   ],
   "n4": [
     {
+      "round": 7143,
+      "date": "2026-12-24",
+      "numbers": [
+        9,
+        8,
+        0,
+        7
+      ]
+    },
+    {
       "round": 7142,
       "date": "2026-12-23",
       "numbers": [
@@ -1892,16 +1902,6 @@ const DEFAULT_NUMBERS_DATA = {
         6,
         5,
         2
-      ]
-    },
-    {
-      "round": 7043,
-      "date": "2026-08-06",
-      "numbers": [
-        8,
-        8,
-        3,
-        5
       ]
     }
   ]
